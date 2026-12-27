@@ -1,0 +1,166 @@
+* { 
+    margin: 0;
+    padding: 0;
+}
+
+header, nav, main, footer { 
+    margin: 15px; 
+    padding: 15px;
+}
+
+body, header, nav, nav a, main, footer { 
+    border: 1px  dashed black; 
+}
+
+header{
+    display:flex;
+    align-items: center;
+}
+
+header img{
+    margin-right: 15px;
+    background-color: black;
+}
+
+header button {
+    margin-left: auto;
+    width: 30px;
+    height: 30px;
+    font-size: medium;
+    flex-shrink: 0;
+    background-color: paleturquoise;
+    padding: 0;
+    line-height: 1;
+}
+
+nav label, nav input {
+    display: none;
+}
+
+nav a {
+    margin-right: 15px;
+}
+
+main h2 {
+    border-bottom: 1px dotted black;
+    padding-bottom: 15px;
+}
+
+main h3 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+main button {
+    background-color: paleturquoise;
+    padding: 5px;
+    margin-top: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: black;
+}
+
+.button {
+    border-bottom: 1px dotted black;
+}
+
+.taula {
+    border: 1px dotted black;
+    padding: 15px;
+    max-width: 600px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    font-weight: normal;
+    text-align: left;
+}
+
+th, td {
+    padding: 8px 5px;
+}
+
+.datuak {
+    border: 1px dotted black;
+    padding: 15px;
+    max-width: 400px;
+}
+
+.datuak p {
+    margin: 15px 0;
+}
+
+.datuak span {
+    display: inline-block;
+    width: 120px;
+    text-align: right;
+    margin-right: 15px;
+}
+
+main button {
+    background-color: paleturquoise;
+    margin: 15px 0;
+    display: block;
+}
+
+@media only screen and (max-width:767px) {
+    header img {
+        max-width: 45%;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav label, nav input {
+    display: none;
+    }
+
+    nav label {
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        background-color: rgba(0, 128, 128, 0.588);
+    }
+
+    nav .loturak {
+        display: none;
+        background-color: paleturquoise;
+    }
+
+    nav input:checked ~ .loturak {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    nav a {
+        display: block;
+        width: max-content;
+    }
+
+    .taula {
+    max-width: none;
+    padding: 5px;
+    }
+
+    th, td {
+    padding: 8px 3px;
+    font-size: 14px;
+    }
+
+    .datuak {
+    max-width: none;
+    padding: 10px;
+    }
+
+    .datuak span {
+    width: 100px;
+    margin-right: 10px;
+    }
+}
