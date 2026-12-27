@@ -1,0 +1,105 @@
+* { 
+    margin: 0;
+    padding: 0;
+}
+header, nav, main, footer { 
+    margin: 15px; 
+    padding: 15px;
+}
+body, header, nav, nav a, main, footer { 
+    border: 1px  dashed black; 
+}
+header{
+    display:flex;
+    align-items: center;
+}
+header img{
+    margin-right: 15px;
+    background-color: black;
+}
+header button {
+    margin-left: auto;
+    width: 30px;
+    height: 30px;
+    font-size: medium;
+    flex-shrink: 0;
+    background-color: paleturquoise;
+    padding: 0;
+    line-height: 1;
+}
+nav label, nav input {
+    display: none;
+}
+nav a {
+    margin-right: 15px;
+}
+main h2 {
+    border-bottom: 1px dotted black;
+    padding-bottom: 15px;
+}
+.datuak {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 15px;
+    align-items: center;
+    border: 1px dotted black;
+    padding: 15px;
+    max-width: 400px;
+    margin-bottom: 15px;
+}
+.datuak label {
+    text-align: right;
+}
+#posta {
+    width: 60px;
+}
+main button {
+    background-color: paleturquoise;
+    padding: 5px;
+    margin-top: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: black;
+}
+@media only screen and (max-width:767px) {
+    header img {
+        max-width: 45%;
+    }
+    header h1 {
+        font-size: 24px;
+    }
+    nav label, nav input {
+    display: none;
+    }
+    nav label {
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        background-color: rgba(0, 128, 128, 0.588);
+    }
+    nav .loturak {
+        display: none;
+        background-color: paleturquoise;
+    }
+    nav input:checked ~ .loturak {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+    nav a {
+        display: block;
+        width: max-content;
+    }
+    .datuak {
+    grid-template-columns: 1fr;
+    gap: 5px;
+    }
+    .datuak label {
+        text-align: left;
+    }
+    .datuak input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

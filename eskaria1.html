@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Eskaria</title>
+        <link rel="stylesheet" href="css/eskaria1.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <header>
+            <img src="img/LolaIndigo_Logo_Blanco.avif" alt="logoa">
+            <h1>Denda</h1>
+            <button onclick="window.location.href='saskia.html'">🛒</button>
+        </header>
+        <nav>
+        <label for="menu">&#9776;</label>
+        <input type="checkbox" id="menu">
+        <div class="loturak">
+            <a href="index.html">Hasiera</a>
+            <a href="katalogoa.html">Katalogoa</a>
+            <a href="nobedadeak.html">Nobedadeak</a>
+            <a href="eskaintzak.html">Eskaintzak</a>
+            <a href="kontaktua.html">Kontaktua</a>
+        </div>
+        </nav>
+        <main>
+            <h2>Eskaria</h2><br>
+            <h3>Zure datuak</h3><br>
+            <form action="https://formspree.io/f/mdezplnp" method="post">
+            <div class="datuak">
+                <label for="izena">Izena:</label>
+                <input type="text" id="izena" name="izena">
+
+                <label for="abizena">Abizena:</label>
+                <input type="text" id="abizena" name="abizena">
+
+                <label for="helbidea">Helbidea:</label>
+                <input type="text" id="helbidea" name="helbidea">
+
+                <label for="herria">Herria:</label>
+                <input type="text" id="herria" name="herria">
+
+                <label for="posta">Posta-kodea:</label>
+                <input type="text" id="posta" name="posta" maxlength="5">
+
+                <label for="probintzia">Probintzia:</label>
+                <input type="text" id="probintzia" name="probintzia">
+
+                <label for="emaila">E-maila:</label>
+                <input type="email" id="emaila" name="emaila">
+            </div>
+            <button type="submit">Bidali</button>
+            <input type="hidden" name="_next" value="https://tusitio.com/eskaria2.html">
+            </form>
+        </main>
+        <footer>
+            <p>&copy; 2026 Lea Artibai Ikastetxea</p>
+        </footer>
+    </body>
+</html>
