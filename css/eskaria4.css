@@ -144,4 +144,11 @@ main button {
         grid-template-columns: 130px 1fr;
         padding: 10px;
     }
+    #titularra {
+        width: auto;
+    }
+
+    #zenbakia {
+        width: auto;
+    }
 }
