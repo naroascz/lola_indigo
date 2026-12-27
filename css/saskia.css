@@ -72,20 +72,34 @@ main button {
         font-size: 30px;
         cursor: pointer;
         background-color: rgba(0, 128, 128, 0.588);
+        border: 1px dotted black;
     }
+
     nav .loturak {
         display: none;
         background-color: paleturquoise;
+        border: 1px dotted black;
+        border-top: none;
     }
+
     nav input:checked ~ .loturak {
         display: flex;
         flex-direction: column;
-        gap: 15px;
-        padding: 15px 0;
+        gap: 0;
+        padding: 0;
     }
+
     nav a {
         display: block;
-        width: max-content;
+        width: auto;
+        padding: 12px 15px;
+        border: none;
+        border-bottom: 1px dotted black;
+        margin-right: 0;
+    }
+
+    nav a:last-child {
+        border-bottom: none;
     }
     .taula {
     overflow-x: visible;

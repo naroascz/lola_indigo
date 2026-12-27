@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Eskaria</title>
+        <link rel="stylesheet" href="css/eskaria4.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <header>
+            <img src="img/LolaIndigo_Logo_Blanco.avif" alt="logoa">
+            <h1>Denda</h1>
+            <button onclick="window.location.href='saskia.html'">🛒</button>
+        </header>
+        <nav>
+            <label for="menu">&#9776;</label>
+            <input type="checkbox" id="menu">
+            <div class="loturak">
+                <a href="index.html">Hasiera</a>
+                <a href="katalogoa.html">Katalogoa</a>
+                <a href="nobedadeak.html">Nobedadeak</a>
+                <a href="kontaktua.html">Kontaktua</a>
+            </div>
+        </nav>
+        <main>
+            <h2>Eskaria</h2>
+            <h3>Kreditu-txartelaren datuak</h3>
+            <form action="eskaria5.html" method="get">
+                <div class="txartela">
+                    <label for="mota">Mota:</label>
+                    <select id="mota" name="mota">
+                        <option>Visa</option>
+                        <option>Mastercard</option>
+                        <option>American Express</option>
+                    </select>
+
+                    <label for="titularra">Titularra:</label>
+                    <input type="text" id="titularra" name="titularra">
+
+                    <label for="zenbakia">Zenbakia:</label>
+                    <input type="text" id="zenbakia" name="zenbakia" maxlength="19">
+
+                    <label for="hilabetea">Iraungitze-data (hh/uu):</label>
+                    <div>
+                        <select id="hilabetea" name="hilabetea">
+                            <option>01</option>
+                            <option>02</option>
+                            <option>03</option>
+                            <option>04</option>
+                            <option>05</option>
+                            <option>06</option>
+                            <option>07</option>
+                            <option>08</option>
+                            <option>09</option>
+                            <option>10</option>
+                            <option>11</option>
+                            <option>12</option>
+                        </select>
+                        <select id="urtea" name="urtea">
+                            <option>2026</option>
+                            <option>2027</option>
+                            <option>2028</option>
+                            <option>2029</option>
+                            <option>2030</option>
+                            <option>2031</option>
+                        </select>
+                    </div>
+
+                    <label for="cvc">CVC:</label>
+                    <input type="text" id="cvc" name="cvc" maxlength="3">
+                </div>
+                <button type="submit">Eskaria bidali</button>
+            </form>
+        </main>
+        <footer>
+            <p>&copy; 2026 Lea Artibai Ikastetxea</p>
+        </footer>
+    </body>
+</html>

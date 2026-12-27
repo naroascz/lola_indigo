@@ -1,0 +1,151 @@
+* { 
+    margin: 0;
+    padding: 0;
+}
+
+header, nav, main, footer { 
+    margin: 15px; 
+    padding: 15px;
+}
+
+body, header, nav, nav a, main, footer { 
+    border: 1px dashed black; 
+}
+
+header {
+    display: flex;
+    align-items: center;
+}
+
+header img {
+    margin-right: 15px;
+    background-color: black;
+}
+
+header button {
+    margin-left: auto;
+    width: 30px;
+    height: 30px;
+    font-size: medium;
+    flex-shrink: 0;
+    background-color: paleturquoise;
+    padding: 0;
+    line-height: 1;
+}
+
+nav label, nav input {
+    display: none;
+}
+
+nav a {
+    margin-right: 15px;
+}
+
+main h2 {
+    border-bottom: 1px dotted black;
+    padding-bottom: 15px;
+}
+
+main h3 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+main p {
+    margin-top: 15px;
+}
+
+main button {
+    background-color: paleturquoise;
+    padding: 5px;
+    margin: 15px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    color: black;
+    display: block;
+}
+
+.txartela {
+    border: 1px dotted black;
+    padding: 15px;
+    max-width: 400px;
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    gap: 20px 15px;
+    align-items: center;
+}
+
+.txartela label {
+    text-align: right;
+}
+
+#mota {
+    width: 150px;
+}
+
+#titularra {
+    width: 200px;
+}
+
+#zenbakia {
+    width: 200px;
+}
+
+#cvc {
+    width: 50px;
+}
+
+@media only screen and (max-width:767px) {
+    header img {
+        max-width: 45%;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav label, nav input {
+        display: none;
+    }
+
+    nav label {
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        background-color: rgba(0, 128, 128, 0.588);
+        border: 1px dotted black;
+    }
+
+    nav .loturak {
+        display: none;
+        background-color: paleturquoise;
+        border: 1px dotted black;
+        border-top: none;
+    }
+
+    nav input:checked ~ .loturak {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        padding: 0;
+    }
+
+    nav a {
+        display: block;
+        width: auto;
+        padding: 12px 15px;
+        border: none;
+        border-bottom: 1px dotted black;
+        margin-right: 0;
+    }
+
+    nav a:last-child {
+        border-bottom: none;
+    }
+
+    .txartela {
+        max-width: none;
+        grid-template-columns: 130px 1fr;
+        padding: 10px;
+    }
+}

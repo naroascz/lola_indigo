@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Kontaktua</title>
+        <link rel="stylesheet" href="css/kontaktua.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <header>
+            <img src="img/LolaIndigo_Logo_Blanco.avif" alt="logoa">
+            <h1>Denda</h1>
+            <button onclick="window.location.href='saskia.html'">🛒</button>
+        </header>
+        <nav>
+            <label for="menu">&#9776;</label>
+            <input type="checkbox" id="menu">
+            <div class="loturak">
+                <a href="index.html">Hasiera</a>
+                <a href="katalogoa.html">Katalogoa</a>
+                <a href="nobedadeak.html">Nobedadeak</a>
+                <a href="kontaktua.html">Kontaktua</a>
+            </div>
+        </nav>
+        <main>
+            <h2>Kontaktua</h2>
+            <form action="https://formspree.io/f/moewyoeb" method="post">
+                <input type="hidden" name="_subject" value="Kontaktua">
+                <p>
+                    <label for="izena">Zure izena:</label><br>
+                    <input type="text" id="izena" name="izena">
+                </p>
+                <p>
+                    <label for="emaila">Email-a:</label><br>
+                    <input type="email" id="emaila" name="emaila">
+                </p>
+                <p>
+                    <label for="mezua">Mezua:</label><br>
+                    <textarea id="mezua" name="mezua" rows="4" cols="30"></textarea>
+                </p>
+                <button type="submit">Bidali</button>
+            </form>
+        </main>
+        <footer>
+            <p>&copy; 2026 Lea Artibai Ikastetxea</p>
+        </footer>
+    </body>
+</html>
